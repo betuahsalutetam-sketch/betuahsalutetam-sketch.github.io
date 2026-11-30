@@ -1,37 +1,37 @@
 # Konten GBP — Salut Etam Betuah
-### Minggu, 29 November 2026
+### Senin, 30 November 2026
 
 ---
 
 ## Google Posts Hari Ini
 
-### Post 1 — Layanan Pendaftaran UT
+### Post 1 — Pendaftaran Mahasiswa Baru UT
 ```
-Minggu ini buka layanan pendaftaran Universitas Terbuka di Samarinda, Balikpapan, Kutai Kartanegara, Bontang, Berau, dan sekitarnya. Daftar sekarang juga, jangan sampai ketinggalan! 📚✨
+Senin ini dibuka pendaftaran mahasiswa baru UT untuk seluruh Kalimantan Timur! Dari Samarinda sampai Berau, daftar sekarang juga. Jangan sampai kuota penuh! 📚✍️
 ```
 
-### Post 2 — Konsultasi Akademik UT
+### Post 2 — Pendaftaran Mahasiswa Baru UT
 ```
-Mau konsultasi soal program studi UT? Datang aja ke layanan Salut Etam Betuah setiap Minggu. Pegawai ramah siap bantu pilih jurusan yang cocok buat kamu 🎓💬
+Mau kuliah sambil bekerja? UT buka pendaftaran mahasiswa baru hari Senin ini! Tersedia di Samarinda, Balikpapan, Bontang, dan seluruh Kalimantim Timur. Buruan daftar! 🎓📖
 ```
 
 ---
 
 ## Template Minta Review (WA)
 ```
-Halo! Terima kasih sudah berkunjung ke Salut Etam Betuah. Kami senang melayani Anda! 😊 Bantu kami berkembang dengan memberikan review: https://g.page/r/CcXrBsm7Ua8xEAE/review
+Halo! Terima kasih sudah berkunjung ke Salut Etam Betuah. Kami senang melayani Anda! Jika puas, bantu kami dengan review di: https://g.page/r/CcXrBsm7Ua8xEAE/review 🙏
 ```
 
 ## Contoh Review Mahasiswa
-**Samarinda:** Seru banget nongkrong di Salut Etam Betuah Samarinda! Suasananya nyaman, makanannya enak, dan harganya terjangkau. Recommended untuk hangout bareng temen-temen! 👍
-**Luar kota:** Waktu kuliah di Balikpapan, sering banget ke Salut Etam Betuah. Tempatnya cozy, WiFi bagus, cocok buat ngerjain tugas atau sekadar santai. Mantap!
-**ASN/RPL:** Pas lagi di Kutai Kartanegara, main ke Salut Etam Betuah sama keluarga. Pelayanannya ramah, minumannya seger, dan suasananya asik. Worth it banget!
+**Samarinda:** Pas banget mampir ke Salut Etam Betuah pas liburan di Samarinda. Makanannya enak, pelayanannya ramah, suasananya cozy. Recommended banget buat yang di kota Samarinda!
+**Luar kota:** Tadi makan di Salut Etam Betuah bareng teman kuliah di Balikpapan. Menu favorit gue habis, tapi yang diganti oke juga. Worth it lah!
+**ASN/RPL:** Nongkrong di Salut Etam Betuah Kutai Kartanegara asik banget. Harganya terjangkau untuk mahasiswa, portion besar, dan wifi-nya kenceng. Bakal balik lagi!
 
 ---
 
 ## Reply Google Maps
-**★★★★★:** Terima kasih atas ulasan bintang 5 Anda! Kami berkomitmen memberikan layanan terbaik untuk setiap pengunjung. Semoga dapat berkunjung kembali! 🙏
-**Keluhan:** Terima kasih feedback Anda. Kami sangat menghargai masukan untuk perbaikan. Tim kami siap membantu—hubungi kami untuk diskusi lebih lanjut. 🙏
+**★★★★★:** Terima kasih atas ulasan bintang lima Anda! Kami berkomitmen memberikan layanan terbaik. Tunggu kunjungan Anda berikutnya ke Salut Etam Betuah. Salam hangat! 🙏
+**Keluhan:** Kami minta maaf atas pengalaman Anda. Masukan berharga untuk kami tingkatkan kualitas. Hubungi kami langsung agar dapat diselesaikan dengan baik. Terima kasih! 🙏
 
 ---
-*29 November 2026 | Auto-generated | salutetambetuah.id | WA: 0822-5063-8289 / 0852-5283-4986*
+*30 November 2026 | Auto-generated | salutetambetuah.id | WA: 0822-5063-8289 / 0852-5283-4986*

@@ -45,6 +45,20 @@ print(f"📌 Keywords: {keywords[:80]}...")
 
 # ── AI Audit ──────────────────────────────────────────────────
 snippet = html_content[:6000] if html_content else "index.html tidak tersedia"
+# ── Fakta terukur dari seluruh index.html (hindari temuan palsu) ──
+_ld = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html_content, re.S)
+_types = sorted(set(re.findall(r'"@type"\s*:\s*"([A-Za-z]+)"', " ".join(_ld))))
+fakta = (
+    f"- JSON-LD yang SUDAH ada di index.html: {len(_ld)} blok, tipe: {', '.join(_types) or 'tidak ada'}\n"
+    f"- Jumlah H1: {len(re.findall(r'<h1[ >]', html_content))}\n"
+    f"- Canonical ada: {'rel=\"canonical\"' in html_content}\n"
+    f"- Panjang title: {len(title)} karakter\n"
+)
+aturan = (
+    "ATURAN: jangan menyebut nama kompetitor atau menyarankan halaman perbandingan dengan kompetitor; "
+    "jangan menyarankan schema yang sudah tercantum pada FAKTA; hanya laporkan masalah yang terbukti dari FAKTA atau penggalan; "
+    "jangan menyebut 'cicilan' (gunakan 'program tabungan Bank BTN'); hindari tanda pisah em-dash.\n"
+)
 
 prompt = f"""Kamu adalah SEO auditor untuk website Salut Etam Betuah (salutetambetuah.id).
 Ini adalah sentra layanan Universitas Terbuka #1 di Samarinda, melayani seluruh Kalimantan Timur dan Indonesia.
@@ -54,6 +68,9 @@ Data hari ini ({TODAY_FULL}):
 - Meta description: {desc}
 - Keywords: {keywords}
 
+FAKTA terukur dari seluruh halaman:
+{fakta}
+{aturan}
 Penggalan HTML (index.html):
 {snippet[:4000]}
 

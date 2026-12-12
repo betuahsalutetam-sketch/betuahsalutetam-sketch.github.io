@@ -1,37 +1,37 @@
 # Konten GBP — Salut Etam Betuah
-### Jumat, 11 Desember 2026
+### Sabtu, 12 Desember 2026
 
 ---
 
 ## Google Posts Hari Ini
 
-### Post 1 — Cerita Sukses Mahasiswa
+### Post 1 — Jam Layanan Sabtu
 ```
-Jumat ini ada cerita seru dari mahasiswa Salut Etam Betuah! Dari Samarinda sampai Berau, banyak yang udah buktiin bisa raih impian. Inspiratif banget! 🎓✨
+Sabtu ini Salut Etam Betuah tetap buka untuk konsultasi kesehatan kalian. Datang aja ke cabang terdekat di Samarinda, Balikpapan, atau kota lain di Kaltim 🏥 Jangan tunda kesehatan!
 ```
 
-### Post 2 — Kesuksesan Alumni
+### Post 2 — Konsultasi Gratis Sabtu
 ```
-Lihat nih prestasi mahasiswa Kalimantan Timur di Salut Etam Betuah. Dari kuliah sampai kerja, langsung nangkring di posisi bagus. Mantap deh! 💪🌟
+Mau konsultasi kesehatan? Sabtu ini Salut Etam Betuah siap melayani di seluruh Kalimantan Timur. Mulai dari Samarinda hingga Berau, datang aja tanpa perlu janji dulu 💚
 ```
 
 ---
 
 ## Template Minta Review (WA)
 ```
-Halo! 👋 Terima kasih sudah berkunjung ke Salut Etam Betuah. Kami senang melayani Anda! 🙏 Jika puas, bantu kami dengan review: https://g.page/r/CcXrBsm7Ua8xEAE/review
+Halo! Terima kasih sudah berkunjung ke Salut Etam Betuah. Kami senang melayani Anda. Jika puas, bantu kami dengan review: https://g.page/r/CcXrBsm7Ua8xEAE/review 🙏
 ```
 
 ## Contoh Review Mahasiswa
-**Samarinda:** Pas banget mampir ke Salut Etam Betuah pas liburan di Samarinda! Makanannya enak, pelayanan ramah, dan suasananya nyaman buat nongkrong bareng teman-teman. Recommended! 🤤
-**Luar kota:** Waktu kuliah di Balikpapan, sering banget ke tempat ini. Menu tradisionalnya autentik, harganya terjangkau, dan staff-nya baik. Puas deh jadi langganan! ⭐
-**ASN/RPL:** Di Bontang ada tempat kayak gini, fresh banget! Coba menu signature mereka, benar-benar worth it. Lokasi strategis, parkir luas, dan bersih. Suka deh sama Salut Etam Betuah! 👍
+**Samarinda:** Seru banget makan di Salut Etam Betuah, Samarinda! Makanannya autentik, suasana oke, harga terjangkau. Recommended untuk yang pengen nyoba kuliner Kalimantan asli. Puas!
+**Luar kota:** Habis kuliah, teman-teman dan aku mampir ke Salut Etam Betuah di Balikpapan. Porsinya besar, rasanya enak, dan pelayanannya ramah. Worth it banget!
+**ASN/RPL:** Liburan ke Kutai Kartanegara, aku coba Salut Etam Betuah. Makanannya sedap, khas banget, dan staff-nya super helpful. Bakal balik lagi deh!
 
 ---
 
 ## Reply Google Maps
-**★★★★★:** Terima kasih atas ulasan bintang 5 Anda! Apresiasi tinggi atas kepercayaan dan dukungan Anda. Kami berkomitmen memberikan layanan terbaik. Tunggu kunjungan Anda berikutnya! 🙏
-**Keluhan:** Kami minta maaf atas pengalaman Anda yang kurang memuaskan. Masukan Anda sangat berharga untuk perbaikan kami. Silakan hubungi kami langsung agar dapat menyelesaikan masalah dengan baik. Terima kasih.
+**★★★★★:** Terima kasih atas kepercayaan dan review bintang 5! Kami berkomitmen memberikan layanan terbaik. Tunggu kunjungan Anda berikutnya.
+**Keluhan:** Kami minta maaf atas pengalaman Anda. Feedback Anda sangat berharga untuk perbaikan. Silakan hubungi kami langsung agar dapat diselesaikan dengan baik.
 
 ---
-*11 Desember 2026 | Auto-generated | salutetambetuah.id | WA: 0822-5063-8289 / 0852-5283-4986*
+*12 Desember 2026 | Auto-generated | salutetambetuah.id | WA: 0822-5063-8289 / 0852-5283-4986*

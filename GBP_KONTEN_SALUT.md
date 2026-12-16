@@ -1,18 +1,18 @@
 # Konten GBP — Salut Etam Betuah
-### Selasa, 15 Desember 2026
+### Rabu, 16 Desember 2026
 
 ---
 
 ## Google Posts Hari Ini
 
-### Post 1 — Layanan UT di Kalimantan Timur
+### Post 1 — RPL ASN dan Karyawan - Pendaftaran
 ```
-Mau kuliah sambil kerja? Universitas Terbuka hadir untuk Samarinda, Balikpapan, Kutai Kartanegara, Bontang, Berau & seluruh Kaltim. Daftar sekarang juga! 📚✨
+Rabu ini! Program RPL (Rekognisi Pembelajaran Lampau) untuk ASN dan karyawan di Samarinda, Balikpapan, Kutai Kartanegara, Bontang, Berau & seluruh Kaltim. Daftar sekarang juga! 📋✨
 ```
 
-### Post 2 — Informasi Pendidikan Kaltim
+### Post 2 — RPL ASN dan Karyawan - Info Penting
 ```
-Fleksibel banget, bisa belajar kapan aja dari rumah. UT solusi pendidikan berkualitas untuk masyarakat Kalimantan Timur. Buruan daftar! 🎓💪
+Mau sertifikat resmi tanpa tes ulang? RPL hadir untuk ASN dan karyawan se-Kalimantan Timur. Rabu ini mulai prosesnya. Jangan kehabisan kesempatan! 🚀📜
 ```
 
 ---
@@ -23,15 +23,15 @@ Halo! 👋 Terima kasih sudah berkunjung ke Salut Etam Betuah. Kami senang melay
 ```
 
 ## Contoh Review Mahasiswa
-**Samarinda:** Seru banget ke Salut Etam Betuah di Samarinda! Makanannya enak, suasananya kece, dan pelayanannya ramah. Bakal balik lagi nih 😋
-**Luar kota:** Habis makan di Salut Etam Betuah Balikpapan, puas deh! Menu variasinya banyak, harga masuk akal, sama tempatnya bersih. Recommended untuk hangout bareng temen!
-**ASN/RPL:** Cobain Salut Etam Betuah di Kutai Kartanegara, mantap! Porsinya lumayan, rasa autentik, dan ga perlu nunggu lama. Worth it untuk dikunjungi 👍
+**Samarinda:** Pas banget mampir ke Salut Etam Betuah waktu di Samarinda! Makanannya enak, pelayanannya ramah, dan suasananya cozy. Recommended buat yang di kota ini! 🔥
+**Luar kota:** Di Balikpapan nih, cobain Salut Etam Betuah. Harga okayish, porsi lumayan, dan staff-nya helpful banget. Lumayan lah buat nongkrong bareng teman! ✨
+**ASN/RPL:** Lagi di Kutai Kartanegara, singgah ke sini deh. Makanannya segar, minumannya seger, dan tempatnya bersih. Worth it untuk dikunjungi ulang! 😋👍
 
 ---
 
 ## Reply Google Maps
-**★★★★★:** Terima kasih atas kepercayaan dan review bintang lima Anda! Kami berkomitmen memberikan pelayanan terbaik. Tunggu kunjungan Anda berikutnya.
-**Keluhan:** Kami minta maaf atas pengalaman Anda. Feedback Anda sangat berharga untuk kami perbaiki. Mohon hubungi kami langsung agar dapat diselesaikan dengan baik.
+**★★★★★:** Terima kasih atas ulasan cemerlang Anda! Kepuasan pelanggan adalah prioritas kami. Kami tunggu kunjungan Anda kembali di Salut Etam Betuah. Salam hangat! 🙏
+**Keluhan:** Kami minta maaf atas pengalaman Anda yang kurang memuaskan. Masukan Anda sangat berharga untuk kami tingkatkan. Mohon hubungi kami langsung untuk solusi terbaik. Terima kasih.
 
 ---
-*15 Desember 2026 | Auto-generated | salutetambetuah.id | WA: 0822-5063-8289 / 0852-5283-4986*
+*16 Desember 2026 | Auto-generated | salutetambetuah.id | WA: 0822-5063-8289 / 0852-5283-4986*
